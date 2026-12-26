@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRAVEEN KR. SAHU | Cybersecurity & Threat Modeling Portfolio</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --green: #3fb950;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2rem;
+      margin-bottom: 2.5rem;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(63, 185, 80, 0.15);
+      color: var(--green);
+      border: 1px solid rgba(63, 185, 80, 0.4);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    h1 { font-size: 2.4rem; margin-bottom: 0.5rem; }
+    .subtitle { color: var(--muted); font-size: 1.15rem; margin-bottom: 1.25rem; }
+    .links a {
+      display: inline-block;
+      margin-right: 1rem;
+      margin-bottom: 0.5rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      padding: 0.45rem 1rem;
+      border-radius: 6px;
+      background: var(--card);
+    }
+    .links a:hover { border-color: var(--accent); }
+    h2 {
+      font-size: 1.4rem;
+      margin-bottom: 1.25rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.75rem;
+    }
+    section { margin-bottom: 3rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+    }
+    .card h3 { color: var(--accent); margin-bottom: 0.5rem; font-size: 1.1rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
+    .tags span {
+      display: inline-block;
+      background: #21262d;
+      color: var(--text);
+      font-size: 0.78rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      margin: 0.2rem 0.2rem 0 0;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">● Open to Opportunities</div>
+      <h1>PRAVEEN KR. SAHU</h1>
+      <p class="subtitle">
+        Cybersecurity & Application Security Enthusiast | Threat Modeling, Reconnaissance & Quality Assurance
+      </p>
+      <div class="links">
+        <a href="https://github.com/srashila69-ops" target="_blank">GitHub</a>
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+        <a href="mailto:srashil69@gmail.com">Email Me</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>About Me</h2>
+      <div class="card">
+        <p style="color: var(--text); margin-bottom: 0;">
+          Detail-oriented professional with hands-on experience in analytical quality control, structured documentation, and cybersecurity fundamentals. Focused on identifying architectural risks early through threat modeling, reconnaissance, and secure application design.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Featured Projects & Labs</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Microsoft SDL Threat Modeling Demo</h3>
+          <p>
+            Designed a complete Data Flow Diagram (DFD) for a web-to-SQL architecture across an Internet Trust Boundary and mitigated 12 STRIDE threats.
+          </p>
+          <div class="tags">
+            <span>Threat Modeling</span>
+            <span>STRIDE</span>
+            <span>AppSec</span>
+            <span>SDL</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Reconnaissance & OSINT Playbook</h3>
+          <p>
+            Built a structured passive and active reconnaissance reference covering footprinting, DNS/WHOIS enumeration, and attack surface mapping.
+          </p>
+          <div class="tags">
+            <span>OSINT</span>
+            <span>Reconnaissance</span>
+            <span>Network Security</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Web Application Security Testing</h3>
+          <p>
+            Conducted vulnerability analysis and secure configuration checks covering SQL Injection, XSS, CSRF, and encrypted transport controls.
+          </p>
+          <div class="tags">
+            <span>OWASP</span>
+            <span>Vulnerability Assessment</span>
+            <span>HTTPS / IPsec</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="card">
+        <div class="tags">
+          <span>Microsoft Threat Modeling Tool</span>
+          <span>STRIDE Framework</span>
+          <span>Passive & Active Recon</span>
+          <span>Nmap & Network Diagnostics</span>
+          <span>OWASP Top 10</span>
+          <span>GLP & Quality Documentation</span>
+          <span>Git & GitHub</span>
+          <span>Windows & Linux</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 PRAVEEN KR. SAHU • Hosted on GitHub Pages</p>
+    </footer>
+  </div>
+</body>
+</html>
